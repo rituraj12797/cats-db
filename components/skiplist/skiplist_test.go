@@ -18,7 +18,6 @@ func newSkiplist[K Key, V Value]() *Skiplist[K, V] {
 		end:   end,
 	}
 }
-
 func TestInsert(t *testing.T) {
 	t.Run("Insert single element", func(t *testing.T) {
 		sl := newSkiplist[int, int]()
